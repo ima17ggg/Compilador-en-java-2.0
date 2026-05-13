@@ -1,0 +1,23 @@
+clase @Prueba2
+{
+   var &fact, &x; 
+   metodo entero @calF(entero &n)
+   {
+      var &i, &f; 
+      &i = 1; 
+      &f = 1; 
+      mientras (&i <= &n)
+      {
+         &f = &f * &i;
+         &i = &i + 1; 
+      }
+      regresar(&f); 
+    }   
+
+   metodo vacio @main()
+   {
+       leer(&x); 
+       &fact = @calF(&x);       
+       escribir(&fact); 
+   }
+}
